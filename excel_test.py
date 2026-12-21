@@ -50,11 +50,10 @@ def frequency_bin(df):
         print(f"There are as such as {col} ")
         return None 
     df = df.dropna(subset=[col])  
-
-
+    
     n = len(df[col])
 
-#let k = 2*K
+    #let k = 2*K
     while j<n:
         k=k+1
         j=2**k
